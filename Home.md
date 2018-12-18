@@ -3,6 +3,7 @@ Welcome to the **Amore** wiki!
 **Amore** is intended to be privacy-conscious social media software that uses ActivityPub to connect with other Fediverse servers. With this, users can interact with people on other servers without creating additional accounts. **Amore** is currently alpha software in very early development.
 
 The following is a rough roadmap:
+
 Version 0.1.* will have basic functionality.
 * Site admin can use config.php to configure website basics.
 * Users can login and have a home page.
