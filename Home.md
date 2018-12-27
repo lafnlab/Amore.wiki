@@ -13,7 +13,7 @@ Version 0.1.* will have basic functionality.
 * Users can delete their own posts.
 
 Version 0.2.* will add the following functionality.
-* Main page will include # of users and # of posts.
+* ~Main page will include # of users and # of posts.~ *Done in v 0.1*
 * Users can set more detailed profile information.
 * Users can @ each other in posts.
 * Users can follow each other.
