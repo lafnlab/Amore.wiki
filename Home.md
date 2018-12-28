@@ -10,10 +10,10 @@ Version 0.1.* will have basic functionality.
 * Users can register if open registration is allowed.
 * Users can set basic profile information.
 * Users can create posts.
-* Users can delete their own posts.
+* ~Users can delete their own posts.~ *Postponed to v0.2*
 
 Version 0.2.* will add the following functionality.
-* ~Main page will include # of users and # of posts.~ *Done in v 0.1*
+* ~Main page will include # of users and # of posts.~ *Done in v0.1*
 * Users can set more detailed profile information.
 * Users can @ each other in posts.
 * Users can follow each other.
