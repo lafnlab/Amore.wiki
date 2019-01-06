@@ -46,6 +46,18 @@ Version 0.2.* will add the following functionality.
     * Visitors by date visit.
     * Visitors by page visited.
     * Visitors by referrer.
+* Admins will have add-, list-, edit-, and delete- pages for
+  * currencies
+  * eye colors
+  * genders
+  * hair colors
+  * locales
+  * nationalities
+  * places
+  * sexualities
+  * spoken languages
+  * time zones
+  * users
 
 Version 0.3.* will add Fediverse functionality
 * ActivityPub client-to-server stuff.
