@@ -4,25 +4,51 @@ Welcome to the **Amore** wiki!
 
 The following is a rough roadmap:
 
-Version 0.1.* will have basic functionality.
-* Site admin can use config.php to configure website basics.
-* Users can login and have a home page.
-* Users can register if open registration is allowed.
-* Users can set basic profile information.
-* Users can create posts.
-* ~Users can delete their own posts.~ *Postponed to v0.2*
+Version 0.1 [has been released](https://github.com/lafnlab/Amore/releases/tag/v0.1).
 
 Version 0.2.* will add the following functionality.
 * ~Main page will include # of users and # of posts.~ *Done in v0.1*
 * Users can set more detailed profile information.
-* Users can @ each other in posts.
-* Users can follow each other.
-* Users can like posts.
-* Posts can be liked.
+* ~Users can @ each other in posts.~ *postponed to v0.3*
+* ~Users can follow each other.~ *postponed to v0.3*
+* ~Users can like posts.~ *postponed to v0.3*
+* ~Posts can be liked.~ *postponed to v0.3*
 * Basic i18n is setup.
-* ActivityPub client-to-server stuff.
+* ~ActivityPub client-to-server stuff.~ *postponed to v0.3*
+* Responsive design so it can be viewed on a variety of devices.
+* the-statistics.php
+  * Total number of users.
+  * Total number of posts.
+  * Number of users by gender.
+  * Number of users by sexuality.
+  * Number of users by spoken language.
+  * Number of users by location.
+  * Number of users by nationality.
+  * Number of active users in past month.
+  * Number of active users in past six months.
+* dash/admin-statistics.php
+  * Total number of users.
+  * Total number of posts.
+  * Number of users by gender.
+  * Number of users by sexuality.
+  * Number of users by spoken language.
+  * Number of users by location.
+  * Number of users by nationality.
+  * Number of active users in past month.
+  * Number of active users in past six months.
+  * Number of users by month and years of joining. 
+  * Unique visitors
+    * Visitors by screen size.
+    * Visitors by browser.
+    * Visitors by operating system.
+    * Visitors by browser locale.
+    * Visitors by country (via IP address).
+    * Visitors by date visit.
+    * Visitors by page visited.
+    * Visitors by referrer.
 
 Version 0.3.* will add Fediverse functionality
+* ActivityPub client-to-server stuff.
 * ActivityPub server-to-server stuff.
 * Users can contact users on other instances.
 * Users can follow users on other instances.
